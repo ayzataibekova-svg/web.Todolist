@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List with API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Todo List</h1>
+    </header>
+
+    <section class="controls">
+      <button id="random-btn" class="btn primary">Load random task</button>
+    </section>
+
+    <section class="add-section">
+      <h2>Add new todo</h2>
+      <div class="add-row">
+        <input
+          type="text"
+          id="new-todo-input"
+          placeholder="Enter todo title"
+        >
+        <button id="add-btn" class="btn">Add</button>
+      </div>
+    </section>
+
+    <p id="status" class="status"></p>
+    <p id="error" class="error"></p>
+
+    <section class="list-section">
+      <h2>Todos</h2>
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
